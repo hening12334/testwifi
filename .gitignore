@@ -1,0 +1,25 @@
+# Keil / MDK build output
+Obj/
+Listings/
+*.axf
+*.bin
+*.crf
+*.d
+*.dep
+*.hex
+*.htm
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+
+# Keil user/workspace files
+*.uvguix.*
+*.uvgui.*
+*.uvgui_*
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
